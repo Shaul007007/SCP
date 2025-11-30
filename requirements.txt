@@ -1,0 +1,10 @@
+streamlit==1.51.0
+pandas==2.2.0
+numpy==1.26.0
+scikit-learn==1.4.0
+plotly==5.18.0
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+requests==2.31.0
+pywebview==4.4.1
+pyinstaller==6.4.0
